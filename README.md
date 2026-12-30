@@ -1,4 +1,4 @@
-# WindMillPTGAdapter-spm
+# WindMillPTGAdapter
 
 Production tag `5.12.1` · Product `PTGAdapter`.
 
